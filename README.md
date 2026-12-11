@@ -89,3 +89,13 @@ Bu proje, nesne tabanlı programlama prensiplerinin gerçek bir uygulama senaryo
 **Geliştirme:** C# Windows Forms & SQL Server
 
 **Proje Türü:** Üniversite Nesne Tabanlı Programlama Projesi
+
+
+<img width="1065" height="623" alt="Ekran görüntüsü 2026-12-11 161624" src="https://github.com/user-attachments/assets/70c9b6e6-5036-407b-b745-1b42f43085d4" />
+
+<img width="1457" height="707" alt="Ekran görüntüsü 2026-12-11 161634" src="https://github.com/user-attachments/assets/a9da0654-b10f-4e55-9d90-aa3f9fcf1736" />
+
+<img width="1457" height="842" alt="Ekran görüntüsü 2026-12-11 161651" src="https://github.com/user-attachments/assets/b573fd06-09d0-459e-a569-c2827bfbc365" />
+<img width="1398" height="766" alt="Ekran görüntüsü 2026-12-11 161701" src="https://github.com/user-attachments/assets/237a833f-931f-4ee3-8447-91a6308baffc" />
+<img width="1327" height="721" alt="Ekran görüntüsü 2026-12-11 161709" src="https://github.com/user-attachments/assets/d8d956b5-1166-4e59-9433-9ffc35a0dad6" />
+
